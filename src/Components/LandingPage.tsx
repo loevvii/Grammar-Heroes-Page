@@ -1,5 +1,5 @@
 import React from "react";
-import { Card, Container, Row } from "react-bootstrap";
+import { Container } from "react-bootstrap";
 import logo from "../assets/images/logo.png";
 
 const LandingPage = () => {
@@ -19,12 +19,13 @@ const LandingPage = () => {
       <Container className="content-layer">
         <div className="hero-section">
           <img src={logo} alt="Grammar Heroes Logo" className="main-logo" />
-          
+
           <p className="sub-tagline">
             GRAMMAR HEROES — Master English grammar with Typo through an adventure through grammatica!
           </p>
 
-          <button type="button" className="btn btn-primary btn-large">
+          <button type="button" className="p3-btn">
+            <span className="btn-star" aria-hidden="true">✦</span>
             Download Now!
           </button>
         </div>

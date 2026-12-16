@@ -26,6 +26,10 @@ const Features = () => {
 
   return (
     <Container className="features-section">
+      <div className="section-heading">
+        <span className="section-kicker">System</span>
+        <h2 className="p3-heading">Features</h2>
+      </div>
       <Row className="g-4">
         {features.map((feature) => (
           <Col md={4} key={feature.id}>
@@ -36,6 +40,7 @@ const Features = () => {
               </div>
               <Card.Body>
                 <div className="feature-meta">
+                  <span>0{feature.id}</span>
                 </div>
                 <Card.Title>{feature.title}</Card.Title>
                 <Card.Text>{feature.description}</Card.Text>
