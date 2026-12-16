@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/Grammar-Heroes-Page/static/css/main.163f68f4.css",
+    "main.js": "/Grammar-Heroes-Page/static/js/main.7704d2a7.js",
+    "static/js/453.35ea1c06.chunk.js": "/Grammar-Heroes-Page/static/js/453.35ea1c06.chunk.js",
+    "static/media/RedHatDisplay-VariableFont_wght.ttf": "/Grammar-Heroes-Page/static/media/RedHatDisplay-VariableFont_wght.f23dfcf30bfa004e3cd9.ttf",
+    "static/media/logo.png": "/Grammar-Heroes-Page/static/media/logo.89ce9b0aa11b5f0722fd.png",
+    "static/media/icon.png": "/Grammar-Heroes-Page/static/media/icon.b560c7d4deb6185f0ea9.png",
+    "index.html": "/Grammar-Heroes-Page/index.html",
+    "main.163f68f4.css.map": "/Grammar-Heroes-Page/static/css/main.163f68f4.css.map",
+    "main.7704d2a7.js.map": "/Grammar-Heroes-Page/static/js/main.7704d2a7.js.map",
+    "453.35ea1c06.chunk.js.map": "/Grammar-Heroes-Page/static/js/453.35ea1c06.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.163f68f4.css",
+    "static/js/main.7704d2a7.js"
+  ]
+}
